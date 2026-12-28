@@ -21,13 +21,17 @@ Type **/pixelcards** to open it.
 
 - **60 fishing cards**: 1% chance on each catch. You only find them by fishing, or craft them with Sands of Time
 
-![The book, open on the Events chapter](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-5-album-en.jpg)
+![The book, open on the Events chapter](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-9-livre-en.jpg)
+
+With the new cards, a full album takes around 1,600 cards found by my simulations, 2,000 if you never fish. Your album, cards and sand are kept.
+
+The rest of this page is the original 0.4.5 presentation, kept as it was: it counted 325 cards, there are now 425.
 
 ## What you collect
 
-- **425 cards**: 132 common, 150 rare, 97 epic and 46 legendary. Characters, places, bosses, creatures, weapons, classes, peoples, historic events and fishing, from the first war to the latest expansions
+- **325 cards**: 100 common, 120 rare, 72 epic and 33 legendary. Characters, places, bosses, creatures, weapons, classes and peoples, from the first war to the latest expansions
 - **A short piece of lore on every card**, and the character who found it, with the date
-- **One album for all your characters**, laid out as a book with a chapter for each kind of card
+- **One album for all your characters**, with tabs by rarity and one for the cards you miss
 - Cards arrive face down. They glow in the color of their rarity, then you turn them over
 
 ![Four rarities](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-2-decouverte-en.jpg)
@@ -50,19 +54,20 @@ Chance of a card:
 - Chest: 25%
 - Herb or ore vein: 6%
 - Ordinary creature: 1%
-- Fish on your line: 1%
 
 Dungeons and raids give better rarities. A boss that has its own card gives that one a third of the time. Your first card is quick: a common one within your first ten loots at the latest. Bad luck has a limit too: an epic or better comes within about ten cards, a legendary within about forty.
 
 ## Sands of Time
 
-A duplicate turns into Sands of Time. Save enough and you can craft the exact card you miss: 100 grains for a common, 200 for a rare, 600 for an epic, 4,000 for a legendary. A full album is meant to take a while, around 1,600 cards found by my simulations, 2,000 if you never fish.
+A duplicate turns into Sands of Time. Save enough and you can craft the exact card you miss: 100 grains for a common, 200 for a rare, 600 for an epic, 4,000 for a legendary. A full album is meant to take a while, around a thousand cards found by my simulations.
 
 ![Duplicates become Sands of Time](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-4-sable-du-temps-en.jpg)
 
 ![Crafting a missing card](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/fabrication-en.gif)
 
-![Some of the cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-6-univers-en.jpg)
+![The album](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-5-album-en.jpg)
+
+![Some of the 325 cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-6-univers-en.jpg)
 
 The pictures on this page are illustrations drawn to the addon's measurements, not screenshots.
 
@@ -75,7 +80,7 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 ## Before you install
 
-It's a young addon. The album, first finds, crafting and the 3D cards have been tried in the game, but **chests, bosses and fishing have only been checked outside of it so far**. If a boss or a long fishing session gives you nothing, or if a card looks wrong, tell me on [GitHub](https://github.com/Vieuxpixels/pixel-cards/issues) or in the comments.
+It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards/issues) or in the comments.
 
 ## License
 
@@ -95,23 +100,23 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 - **Le livre** : une couverture de cuir illustrée s'ouvre, et les pages tournent. Bleue pour l'Alliance et rouge pour la Horde avec Pixel-UI, brune sans. Un clic passe l'ouverture, une option la retire
 - **Douze chapitres**, une recherche, et des filtres par rareté, époque, cartes trouvées ou manquantes, et personnage
-
 - **40 événements historiques**, de l'ouverture d'Ahn'Qiraj à Teldrassil en flammes
-
 - **60 cartes de pêche** : 1 % de chance à chaque prise. Elles ne se trouvent qu'en pêchant, ou se fabriquent avec le Sable du temps
 
-## Ce que tu collectionnes
+Avec les nouvelles cartes, un album complet demande environ 1 600 cartes trouvées d'après mes simulations, 2 000 sans pêcher. Ton album, tes cartes et ton sable sont gardés.
 
-- **425 cartes** : 132 communes, 150 rares, 97 épiques et 46 légendaires. Personnages, lieux, boss, créatures, armes, classes, peuples, événements historiques et pêche
+La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : elle comptait 325 cartes, il y en a maintenant 425.
+
+- **325 cartes** : 100 communes, 120 rares, 72 épiques et 33 légendaires. Personnages, lieux, boss, créatures, armes, classes et peuples
 - **Un court texte d'histoire sur chaque carte**, avec le personnage qui l'a trouvée et la date
-- **Un seul album pour tous tes personnages**, présenté comme un livre, un chapitre par genre de carte
+- **Un seul album pour tous tes personnages**, avec un onglet pour les cartes manquantes
 
-**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre 25 %, plante ou filon 6 %, créature ordinaire 1 %, poisson au bout de la ligne 1 %. Les donjons et les raids donnent de meilleures raretés. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
+**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre 25 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
 
 **Sable du temps** : un double se change en sable, et le sable fabrique la carte de ton choix. 100 grains pour une commune, 200 pour une rare, 600 pour une épique, 4 000 pour une légendaire.
 
 Les cartes sont là pour le plaisir : aucun avantage en jeu, rien à acheter. L'album s'ouvre aussi par un bouton de minicarte, qu'on peut cacher dans Options > AddOns. L'addon marche seul, et prend les couleurs de Pixel-UI Forever si tu l'as.
 
-Il est jeune : l'album, les premières trouvailles, la fabrication et les cartes en 3D ont été essayés en jeu, mais **les coffres, les boss et la pêche n'ont été vérifiés qu'en dehors**. Si quelque chose ne va pas, dis-moi quel boss ou quelle carte.
+Il est tout jeune : l'album, une première trouvaille, la découverte et la fabrication ont été essayés en jeu, mais **les coffres et les boss n'ont été vérifiés qu'en dehors du jeu**. Si quelque chose ne va pas, dis-moi quel boss ou quelle carte.
 
 Copyright (c) 2026 Vieuxpixels, tous droits réservés. L'addon est gratuit : lis son code, modifie ta propre copie, montre-le dans tes vidéos. Ne le republie pas, modifié ou non, et ne réutilise pas son code, ses textes ou ses dessins sans me demander. Les images et modèles 3D viennent de ton jeu et appartiennent à Blizzard Entertainment. Créé avec l'aide d'outils d'IA.
