@@ -1,5 +1,5 @@
 CurseForge gallery, in this order (-en files):
-1. panneau-1-banniere-en.jpg : 325 Warcraft cards to collect while you play
+1. panneau-1-banniere-forever-en.jpg : 425 Warcraft cards to collect while you play
 2. panneau-2-decouverte-en.jpg : Four rarities, told by the glow
 3. panneau-3-ou-les-trouver-en.jpg : Where cards come from
 4. panneau-4-sable-du-temps-en.jpg : Duplicates become Sands of Time

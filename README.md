@@ -1,8 +1,8 @@
-# Pixel-Cards
+# Pixel-Cards Forever
 
-![Pixel-Cards](.github/images/panneau-1-banniere-en.jpg)
+![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-en.jpg)
 
-**[Lire en français](#pixel-cards-en-français)**
+**[Lire en français](#pixel-cards-forever-en-français)**
 
 For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in your chests, your gathering and your fights. Find them, turn them over, fill your album.
 
@@ -112,11 +112,11 @@ Made with the help of AI tools. Unofficial fan project, not affiliated with Bliz
 
 ---
 
-# Pixel-Cards en français
+# Pixel-Cards Forever en français
 
 Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats. Trouve-les, retourne-les, remplis ton album. Tape **/cartes** pour l'ouvrir.
 
-![Pixel-Cards](.github/images/panneau-1-banniere-fr.jpg)
+![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-fr.jpg)
 
 ## Nouveautés de la 0.5.1
 

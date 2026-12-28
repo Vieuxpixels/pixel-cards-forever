@@ -2,7 +2,7 @@ Warcraft cards are hidden in your chests, your gathering and your fights. Find t
 
 Type **/pixelcards** to open it.
 
-![Pixel-Cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-1-banniere-en.jpg)
+![Pixel-Cards Forever](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-1-banniere-forever-en.jpg)
 
 ## New in 0.5.1
 
