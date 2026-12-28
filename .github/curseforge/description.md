@@ -80,7 +80,7 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 ## Good to know
 
-- The cards are for pleasure only: no gold, no advantage, nothing to buy, nothing sent to other players
+- The cards are for pleasure only: no gold, no advantage, nothing to buy, nothing sent to other players unless you click Share
 - It works on its own. If you use [Pixel-UI Forever](https://www.curseforge.com/wow/addons/pixel-ui-forever), the album takes its colors
 - The addon is in French on a French client, in English on any other
 - Open the album from the minimap button (left click; right click for the options) or with `/pixelcards`. The button can be moved, or hidden in Options > AddOns > Pixel-Cards
