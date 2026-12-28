@@ -8,6 +8,13 @@ For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in you
 
 Type **/pixelcards** to open it.
 
+## New in 0.5.1
+
+- **A statistics page** in the book: your cards by rarity and by origin (chests, creatures, bosses, fishing...), and how many cards at most before a guaranteed epic or legendary.
+- **Share a card** with your guild or your group: open a card you own, click the button under it. Nothing is ever sent without your click.
+- **About 60 cards with a 3D model reframed**: creatures that were cut off, too small or off-center now fit their frame, and the smoke and glows that hid some of them are gone.
+- **The gem on the back of a card** takes the color of its rarity, for the cards you are missing too.
+
 ## New in 0.5.0
 
 **100 new cards, and the album is now a real book.**
@@ -110,6 +117,13 @@ Made with the help of AI tools. Unofficial fan project, not affiliated with Bliz
 Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats. Trouve-les, retourne-les, remplis ton album. Tape **/cartes** pour l'ouvrir.
 
 ![Pixel-Cards](.github/images/panneau-1-banniere-fr.jpg)
+
+## Nouveautés de la 0.5.1
+
+- **Une page de statistiques** dans le livre : tes cartes par rareté et par origine (coffres, créatures, boss, pêche...), et combien de cartes au plus avant une épique ou une légendaire garantie.
+- **Partage une carte** avec ta guilde ou ton groupe : ouvre une carte que tu possèdes, clique sur le bouton dessous. Rien ne part sans ton clic.
+- **Environ 60 cartes à modèle 3D recadrées** : les créatures coupées, trop petites ou mal centrées tiennent maintenant dans leur cadre, et la fumée ou les lueurs qui en cachaient certaines ont disparu.
+- **Le joyau au dos d'une carte** prend la couleur de sa rareté, même pour les cartes qui te manquent.
 
 ## Nouveautés de la 0.5.0
 
