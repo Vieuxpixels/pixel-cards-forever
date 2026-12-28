@@ -27,7 +27,7 @@ body:
     id: version
     attributes:
       label: Pixel-Cards version, in the AddOns list / Version, dans la liste des AddOns
-      placeholder: 0.4.5
+      placeholder: 0.5.0
     validations:
       required: true
   - type: textarea
