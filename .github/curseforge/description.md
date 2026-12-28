@@ -59,15 +59,13 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards/issues) or in the comments.
 
-I'm not a professional developer. I built this with a lot of help from an AI assistant and I check it in game.
-
 ## License
 
 Copyright (c) 2026 Vieuxpixels, all rights reserved. Pixel-Cards is free to use: read its code, change your own copy, show it in your videos. Please don't republish it, modified or not, and don't reuse its code, texts or drawings in another addon without asking me first.
 
 The pictures and 3D models on the cards are read from your own game, are not included in the download, and belong to Blizzard Entertainment.
 
-Unofficial fan project, not affiliated with Blizzard Entertainment.
+Made with the help of AI tools. Unofficial fan project, not affiliated with Blizzard Entertainment.
 
 ## En français
 
@@ -83,6 +81,6 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 Les cartes sont là pour le plaisir : aucun avantage en jeu, rien à acheter. L'album s'ouvre aussi par un bouton de minicarte, qu'on peut cacher dans Options > AddOns. L'addon marche seul, et prend les couleurs de Pixel-UI Forever si tu l'as.
 
-Il est tout jeune : l'album, une première trouvaille, la découverte et la fabrication ont été essayés en jeu, mais **les coffres et les boss n'ont été vérifiés qu'en dehors du jeu**. Si quelque chose ne va pas, dis-moi quel boss ou quelle carte. Je ne suis pas développeur : je l'ai fait avec beaucoup d'aide d'une IA, et je vérifie en jeu.
+Il est tout jeune : l'album, une première trouvaille, la découverte et la fabrication ont été essayés en jeu, mais **les coffres et les boss n'ont été vérifiés qu'en dehors du jeu**. Si quelque chose ne va pas, dis-moi quel boss ou quelle carte.
 
-Copyright (c) 2026 Vieuxpixels, tous droits réservés. L'addon est gratuit : lis son code, modifie ta propre copie, montre-le dans tes vidéos. Ne le republie pas, modifié ou non, et ne réutilise pas son code, ses textes ou ses dessins sans me demander. Les images et modèles 3D viennent de ton jeu et appartiennent à Blizzard Entertainment.
+Copyright (c) 2026 Vieuxpixels, tous droits réservés. L'addon est gratuit : lis son code, modifie ta propre copie, montre-le dans tes vidéos. Ne le republie pas, modifié ou non, et ne réutilise pas son code, ses textes ou ses dessins sans me demander. Les images et modèles 3D viennent de ton jeu et appartiennent à Blizzard Entertainment. Créé avec l'aide d'outils d'IA.
