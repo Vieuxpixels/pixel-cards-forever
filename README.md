@@ -91,7 +91,7 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 ## Before you install
 
-It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards/issues) or in the comments.
+It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards-forever/issues) or in the comments.
 
 ## Install
 

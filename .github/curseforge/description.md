@@ -2,7 +2,7 @@ Warcraft cards are hidden in your chests, your gathering and your fights. Find t
 
 Type **/pixelcards** to open it.
 
-![Pixel-Cards Forever](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-1-banniere-forever-en.jpg)
+![Pixel-Cards Forever](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-1-banniere-forever-en.jpg)
 
 ## New in 0.5.1
 
@@ -15,20 +15,20 @@ Type **/pixelcards** to open it.
 
 **100 new cards, and the album is now a real book.**
 
-![The leather cover opens, then a page turns](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/ouverture-en.gif)
+![The leather cover opens, then a page turns](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/ouverture-en.gif)
 
 - **The book**: an illustrated leather cover opens onto it, and its pages turn. Blue for the Alliance and red for the Horde with Pixel-UI, brown without. You can skip the opening with a click, or turn it off in the options
 - **Twelve chapters**, a search box, and filters by rarity, era, cards you own or miss, and who found them
 
-![Five of the forty historic events](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-7-evenements-en.jpg)
+![Five of the forty historic events](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-7-evenements-en.jpg)
 
 - **40 historic events**, from the opening of Ahn'Qiraj to the burning of Teldrassil
 
-![Five of the sixty fishing cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-8-peche-en.jpg)
+![Five of the sixty fishing cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-8-peche-en.jpg)
 
 - **60 fishing cards**: 1% chance on each catch. You only find them by fishing, or craft them with Sands of Time
 
-![The book, open on the Events chapter](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-9-livre-en.jpg)
+![The book, open on the Events chapter](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-9-livre-en.jpg)
 
 With the new cards, a full album takes around 1,600 cards found by my simulations, 2,000 if you never fish. Your album, cards and sand are kept.
 
@@ -41,17 +41,17 @@ The rest of this page is the original 0.4.5 presentation, kept as it was: it cou
 - **One album for all your characters**, with tabs by rarity and one for the cards you miss
 - Cards arrive face down. They glow in the color of their rarity, then you turn them over
 
-![Four rarities](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-2-decouverte-en.jpg)
+![Four rarities](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-2-decouverte-en.jpg)
 
-![Turning a card over, one of each rarity](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/decouverte-en.gif)
+![Turning a card over, one of each rarity](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/decouverte-en.gif)
 
 ## Where cards come from
 
 Just play. When you find a card, it spins in with a glow in the color of its rarity. Click it when you have a moment, it waits for you and never shows during a fight.
 
-![The notice when you find a card, one of each rarity](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/annonce-en.gif)
+![The notice when you find a card, one of each rarity](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/annonce-en.gif)
 
-![Chance of a card for each source](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-3-ou-les-trouver-en.jpg)
+![Chance of a card for each source](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-3-ou-les-trouver-en.jpg)
 
 Chance of a card:
 
@@ -68,13 +68,13 @@ Dungeons and raids give better rarities. A boss that has its own card gives that
 
 A duplicate turns into Sands of Time. Save enough and you can craft the exact card you miss: 100 grains for a common, 200 for a rare, 600 for an epic, 4,000 for a legendary. A full album is meant to take a while, around a thousand cards found by my simulations.
 
-![Duplicates become Sands of Time](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-4-sable-du-temps-en.jpg)
+![Duplicates become Sands of Time](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-4-sable-du-temps-en.jpg)
 
-![Crafting a missing card](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/fabrication-en.gif)
+![Crafting a missing card](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/fabrication-en.gif)
 
-![The album](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-5-album-en.jpg)
+![The album](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-5-album-en.jpg)
 
-![Some of the 325 cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards/main/.github/images/panneau-6-univers-en.jpg)
+![Some of the 325 cards](https://raw.githubusercontent.com/Vieuxpixels/pixel-cards-forever/main/.github/images/panneau-6-univers-en.jpg)
 
 The pictures on this page are illustrations drawn to the addon's measurements, not screenshots.
 
@@ -87,7 +87,7 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 ## Before you install
 
-It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards/issues) or in the comments.
+It's a very young addon. I opened the album, found a first card while playing, turned cards over and crafted one, but **chests, dungeon bosses and raid bosses have only been checked outside the game so far**. If a boss gives you nothing several times in a row, or a 3D model is badly framed on its card, tell me which one on [GitHub](https://github.com/Vieuxpixels/pixel-cards-forever/issues) or in the comments.
 
 ## License
 
