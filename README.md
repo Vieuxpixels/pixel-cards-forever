@@ -8,6 +8,13 @@ For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in you
 
 Type **/pixelcards** to open it.
 
+## New in 0.5.2
+
+- **A golden seal for every chapter you complete**: it drops onto the page with a "Chapter complete!" ribbon, once per chapter and never in combat, then stays in the book and on the chapter's bookmark. The full album has its own
+- **The options pages have a new look**: parchment and gold corners, or the style of Pixel-UI Forever if you have it
+- **A new "About" page** with my other addons and their addresses to copy
+- In game, the addon is now called **Pixel-Cards Forever**
+
 ## New in 0.5.1
 
 - **A statistics page** in the book: your cards by rarity and by origin (chests, creatures, bosses, fishing...), and how many cards at most before a guaranteed epic or legendary.
@@ -118,6 +125,13 @@ Made with the help of AI tools. Unofficial fan project, not affiliated with Bliz
 Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats. Trouve-les, retourne-les, remplis ton album. Tape **/cartes** pour l'ouvrir.
 
 ![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-fr.jpg)
+
+## Nouveautés de la 0.5.2
+
+- **Un sceau doré pour chaque chapitre complet** : il tombe sur la page avec un ruban « Chapitre complet ! », une seule fois par chapitre et jamais en combat, puis reste dans le livre et sur le signet du chapitre. L'album entier a aussi le sien
+- **Les pages d'options sont habillées** : parchemin et coins dorés, ou le style de Pixel-UI Forever si tu l'as
+- **Une nouvelle page « À propos »** avec mes autres addons et leurs adresses à copier
+- Dans le jeu, l'addon s'appelle maintenant **Pixel-Cards Forever**
 
 ## Nouveautés de la 0.5.1
 
