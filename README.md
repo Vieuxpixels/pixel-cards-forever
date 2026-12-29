@@ -8,6 +8,12 @@ For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in you
 
 Type **/pixelcards** to open it.
 
+## New in 0.5.3
+
+- **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World bosses can still turn up anywhere, and Sands of Time can still craft any of them
+- **16 cards have a new illustration**, including Karazhan, the Caverns of Time, Zul'Gurub, Alexstrasza and Teldrassil
+- **Fixed**: some 3D cards, like The Prophet Skeram, could open in extreme close-up the first time
+
 ## New in 0.5.2
 
 - **A golden seal for every chapter you complete**: it drops onto the page with a "Chapter complete!" ribbon, once per chapter and never in combat, then stays in the book and on the chapter's bookmark. The full album has its own
@@ -41,7 +47,7 @@ Type **/pixelcards** to open it.
 
 ![The book, open on the Events chapter](.github/images/panneau-9-livre-en.jpg)
 
-With the new cards, a full album takes around 1,600 cards found by my simulations, 2,000 if you never fish. Your album, cards and sand are kept.
+With the new cards, a full album takes around 1,300 cards found by my simulations if you run dungeons and raids, 2,100 with dungeons only, 2,800 with neither. Your album, cards and sand are kept.
 
 The rest of this page is the original 0.4.5 presentation, kept as it was: it counted 325 cards, there are now 425.
 
@@ -73,11 +79,11 @@ Chance of a card:
 - Herb or ore vein: 6%
 - Ordinary creature: 1%
 
-Dungeons and raids give better rarities. A boss that has its own card gives that one a third of the time. Your first card is quick: a common one within your first ten loots at the latest. Bad luck has a limit too: an epic or better comes within about ten cards, a legendary within about forty.
+Dungeons and raids give better rarities, and they are the only places where the cards of their bosses drop. A boss that has its own card gives that one a third of the time. Your first card is quick: a common one within your first ten loots at the latest. Bad luck has a limit too: an epic or better comes within about ten cards, a legendary within about forty.
 
 ## Sands of Time
 
-A duplicate turns into Sands of Time. Save enough and you can craft the exact card you miss: 100 grains for a common, 200 for a rare, 600 for an epic, 4,000 for a legendary. A full album is meant to take a while, around a thousand cards found by my simulations.
+A duplicate turns into Sands of Time. Save enough and you can craft the exact card you miss: 100 grains for a common, 200 for a rare, 600 for an epic, 4,000 for a legendary. A full album is meant to take a while: the figures are at the top of this page.
 
 ![Duplicates become Sands of Time](.github/images/panneau-4-sable-du-temps-en.jpg)
 
@@ -126,6 +132,12 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 ![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-fr.jpg)
 
+## Nouveautés de la 0.5.3
+
+- **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Les boss du monde peuvent toujours tomber partout, et le Sable du temps permet toujours de tous les fabriquer
+- **16 cartes ont une nouvelle illustration**, dont Karazhan, les Cavernes du temps, Zul'Gurub, Alexstrasza et Teldrassil
+- **Corrigé** : certaines cartes en 3D, comme le prophète Skeram, pouvaient s'ouvrir en très gros plan la première fois
+
 ## Nouveautés de la 0.5.2
 
 - **Un sceau doré pour chaque chapitre complet** : il tombe sur la page avec un ruban « Chapitre complet ! », une seule fois par chapitre et jamais en combat, puis reste dans le livre et sur le signet du chapitre. L'album entier a aussi le sien
@@ -159,7 +171,7 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 ![Le livre, ouvert au chapitre Événements](.github/images/panneau-9-livre-fr.jpg)
 
-Avec les nouvelles cartes, un album complet demande environ 1 600 cartes trouvées d'après mes simulations, 2 000 sans pêcher. Ton album, tes cartes et ton sable sont gardés.
+Avec les nouvelles cartes, un album complet demande environ 1 300 cartes trouvées d'après mes simulations si tu fais des donjons et des raids, 2 100 avec les donjons seulement, 2 800 sans les deux. Ton album, tes cartes et ton sable sont gardés.
 
 La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : elle comptait 325 cartes, il y en a maintenant 425.
 
@@ -173,7 +185,7 @@ La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : ell
 
 ![Où trouver les cartes](.github/images/panneau-3-ou-les-trouver-fr.jpg)
 
-**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre 25 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
+**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre 25 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés, et les cartes de leurs boss ne se trouvent que là. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
 
 **Sable du temps** : un double se change en sable, et le sable fabrique la carte de ton choix. 100 grains pour une commune, 200 pour une rare, 600 pour une épique, 4 000 pour une légendaire.
 
