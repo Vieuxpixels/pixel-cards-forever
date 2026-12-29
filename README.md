@@ -86,6 +86,7 @@ The pictures on this page are illustrations drawn to the addon's measurements, n
 
 - The cards are for pleasure only: no gold, no advantage, nothing to buy, nothing sent to other players unless you click Share
 - It works on its own. If you use [Pixel-UI Forever](https://www.curseforge.com/wow/addons/pixel-ui-forever), the album takes its colors
+- I also make [Pixel-Hub Forever](https://www.curseforge.com/wow/addons/pixel-hub-forever), a modular toolbox: auction house, loot, walking routes and more. Each addon works without the others
 - The addon is in French on a French client, in English on any other
 - Open the album from the minimap button (left click; right click for the options) or with `/pixelcards`. The button can be moved, or hidden in Options > AddOns > Pixel-Cards
 
@@ -171,6 +172,8 @@ La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : ell
 ![L’album](.github/images/panneau-5-album-fr.jpg)
 
 Les cartes sont là pour le plaisir : aucun avantage en jeu, rien à acheter. L'album s'ouvre aussi par un bouton de minicarte, qu'on peut cacher dans Options > AddOns. L'addon marche seul, et prend les couleurs de Pixel-UI Forever si tu l'as.
+
+Mes autres addons, chacun marche sans les autres : [Pixel-UI Forever](https://www.curseforge.com/wow/addons/pixel-ui-forever), une interface aux couleurs de ta faction, et [Pixel-Hub Forever](https://www.curseforge.com/wow/addons/pixel-hub-forever), une boîte à outils modulaire.
 
 Il est tout jeune : l'album, une première trouvaille, la découverte et la fabrication ont été essayés en jeu, mais **les coffres et les boss n'ont été vérifiés qu'en dehors du jeu**. Si quelque chose ne va pas, dis-moi quel boss ou quelle carte.
 
