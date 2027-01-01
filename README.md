@@ -8,18 +8,21 @@ For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in you
 
 Type **/pixelcards** to open it.
 
-## New in 0.5.5
+## New in 0.5.6
 
-The album grows from 425 to **525 cards**. The two new chapters feature 100 in-game 3D models across 38 common, 30 rare, 22 epic and 10 legendary cards.
-
-- **Mounts** adds 40 rides, including the Swift Zulian Tiger and the Black Qiraji Battle Tank.
-- **Hunting trophies** adds 60 creatures. Looting a featured rare can earn you its own portrait.
 - **Plan a hunt.** Mark missing cards as favorites, filter by loot source and check the boss location and targeted chance in the journal. Rarity guarantees can temporarily block a targeted draw.
 - **Earn Sands of Time** with three daily and four weekly challenges. Claim rewards in the journal before midnight UTC. Weekly challenges reset on Monday. Collection achievements count cards you already own.
 - **Explore six statistics spreads.** Compare observed rates with base chances, review your last 20 cards and track chapter progress, bosses, duplicates, sand and streaks. Older albums retain their known totals.
 - **Compare albums in a group.** Sharing is off by default. Enabling it lets group members request your list of owned cards. Select a member who replied to see which cards you are missing.
 - **Loot fixes.** Fishing rises from 1% to 2%. World bosses have their own source. Whitemane and Mograine now have separate targets, and successive boss kills are tracked individually. Ordinary named creatures use the ordinary rate.
 - Legendary cards gain animated effects when revealed.
+
+## New in 0.5.5
+
+The album grows from 425 to **525 cards**. The two new chapters feature 100 in-game 3D models across 38 common, 30 rare, 22 epic and 10 legendary cards.
+
+- **Mounts** adds 40 rides, including the Swift Zulian Tiger and the Black Qiraji Battle Tank.
+- **Hunting trophies** adds 60 creatures. Looting a featured rare can earn you its own portrait.
 
 ## New in 0.5.4
 
@@ -29,7 +32,7 @@ The album grows from 425 to **525 cards**. The two new chapters feature 100 in-g
 
 ## New in 0.5.3
 
-- **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World boss cards now have their own targeted source in 0.5.5, and Sands of Time can still craft any of them
+- **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World boss cards now have their own targeted source in 0.5.6, and Sands of Time can still craft any of them
 - **16 cards have a new illustration**, including Karazhan, the Caverns of Time, Zul'Gurub, Alexstrasza and Teldrassil
 - **Fixed**: some 3D cards, like The Prophet Skeram, could open in extreme close-up the first time
 
@@ -154,18 +157,21 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 ![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-fr.jpg)
 
-## Nouveautés de la 0.5.5
+## Nouveautés de la 0.5.6
 
-L’album passe de 425 à **525 cartes**. Les deux nouveaux chapitres utilisent les modèles 3D du jeu pour les 100 nouvelles cartes, dont 38 communes, 30 rares, 22 épiques et 10 légendaires.
-
-- **Montures** réunit 40 montures, du Tigre zulien rapide au Char d’assaut qiraji noir.
-- **Tableau de chasse** rassemble 60 créatures. En fouillant une créature rare du chapitre, tu peux obtenir son portrait.
 - **Prépare ta chasse.** Ajoute les cartes manquantes à tes favoris, filtre par source et consulte les lieux des boss et les chances de butin ciblé dans le carnet. Une garantie de rareté peut temporairement bloquer un tirage ciblé.
 - **Gagne du Sable du temps** avec trois défis quotidiens et quatre hebdomadaires. Récupère tes récompenses dans le carnet avant minuit UTC. Les défis hebdomadaires se renouvellent le lundi. Les succès tiennent compte de tes anciennes cartes.
 - **Feuillette six doubles pages de statistiques.** Compare les taux observés aux chances de base, retrouve tes 20 dernières cartes et suis tes chapitres, tes boss, tes doublons, ton sable et tes séries de malchance. Les anciens albums conservent leurs totaux connus.
 - **Compare tes cartes en groupe.** Le partage est désactivé par défaut. Si tu l’actives, les membres du groupe peuvent demander la liste des cartes que tu possèdes. Choisis un membre qui a répondu pour voir les cartes qui te manquent.
 - **Butin corrigé.** La pêche passe de 1 % à 2 %. Les boss du monde ont leur propre source. Blanchetête et Mograine ont chacun leur tirage ciblé. Les boss vaincus à la suite sont comptés séparément. Les créatures ordinaires nommées suivent le taux ordinaire.
 - Les cartes légendaires bénéficient de nouveaux effets animés à la découverte.
+
+## Nouveautés de la 0.5.5
+
+L’album passe de 425 à **525 cartes**. Les deux nouveaux chapitres utilisent les modèles 3D du jeu pour les 100 nouvelles cartes, dont 38 communes, 30 rares, 22 épiques et 10 légendaires.
+
+- **Montures** réunit 40 montures, du Tigre zulien rapide au Char d’assaut qiraji noir.
+- **Tableau de chasse** rassemble 60 créatures. En fouillant une créature rare du chapitre, tu peux obtenir son portrait.
 
 ## Nouveautés de la 0.5.4
 
@@ -175,7 +181,7 @@ L’album passe de 425 à **525 cartes**. Les deux nouveaux chapitres utilisent 
 
 ## Nouveautés de la 0.5.3
 
-- **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Depuis la 0.5.5, les boss du monde ont leur propre source ciblée, et le Sable du temps permet toujours de tous les fabriquer
+- **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Depuis la 0.5.6, les boss du monde ont leur propre source ciblée, et le Sable du temps permet toujours de tous les fabriquer
 - **16 cartes ont une nouvelle illustration**, dont Karazhan, les Cavernes du temps, Zul'Gurub, Alexstrasza et Teldrassil
 - **Corrigé** : certaines cartes en 3D, comme le prophète Skeram, pouvaient s'ouvrir en très gros plan la première fois
 
