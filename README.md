@@ -10,11 +10,16 @@ Type **/pixelcards** to open it.
 
 ## New in 0.5.5
 
-The album grows from 425 to **525 cards** with two new chapters. All 100 new cards feature 3D models from the game.
+The album grows from 425 to **525 cards**. The two new chapters feature 100 in-game 3D models across 38 common, 30 rare, 22 epic and 10 legendary cards.
 
-- **Mounts** brings together 40 mounts, from the Swift Zulian Tiger to the Black Qiraji Battle Tank.
-- **Hunting trophies** features 60 creatures, including Humar the Pridelord and Rak’shiri. When a rare creature gives you a card, you have a chance to find its own portrait.
-- The new cards include 38 common, 30 rare, 22 epic and 10 legendary cards. You can also craft missing cards with Sands of Time.
+- **Mounts** adds 40 rides, including the Swift Zulian Tiger and the Black Qiraji Battle Tank.
+- **Hunting trophies** adds 60 creatures. Looting a featured rare can earn you its own portrait.
+- **Plan a hunt.** Mark missing cards as favorites, filter by loot source and check the boss location and targeted chance in the journal. Rarity guarantees can temporarily block a targeted draw.
+- **Earn Sands of Time** with three daily and four weekly challenges. Claim rewards in the journal before midnight UTC. Weekly challenges reset on Monday. Collection achievements count cards you already own.
+- **Explore six statistics spreads.** Compare observed rates with base chances, review your last 20 cards and track chapter progress, bosses, duplicates, sand and streaks. Older albums retain their known totals.
+- **Compare albums in a group.** Sharing is off by default. Enabling it lets group members request your list of owned cards. Select a member who replied to see which cards you are missing.
+- **Loot fixes.** Fishing rises from 1% to 2%. World bosses have their own source. Whitemane and Mograine now have separate targets, and successive boss kills are tracked individually. Ordinary named creatures use the ordinary rate.
+- Legendary cards gain animated effects when revealed.
 
 ## New in 0.5.4
 
@@ -24,7 +29,7 @@ The album grows from 425 to **525 cards** with two new chapters. All 100 new car
 
 ## New in 0.5.3
 
-- **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World bosses can still turn up anywhere, and Sands of Time can still craft any of them
+- **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World boss cards now have their own targeted source in 0.5.5, and Sands of Time can still craft any of them
 - **16 cards have a new illustration**, including Karazhan, the Caverns of Time, Zul'Gurub, Alexstrasza and Teldrassil
 - **Fixed**: some 3D cards, like The Prophet Skeram, could open in extreme close-up the first time
 
@@ -89,12 +94,14 @@ Chance of a card:
 - Raid boss: 100%
 - Dungeon boss: 50%
 - Rare creature: 40%
+- Fishing: 2%
+- Identified world boss: 50%
 - Recognized treasure chest: 25%
 - Ordinary pickup (including quest objects): 1%
 - Herb or ore vein: 6%
 - Ordinary creature: 1%
 
-Dungeons and raids give better rarities, and they are the only places where the cards of their bosses drop. A boss that has its own card gives that one a third of the time. Your first card is quick: a common one within your first ten loots at the latest. Bad luck has a limit too: an epic or better comes within about ten cards, a legendary within about forty.
+Dungeons and raids give better rarities, and they are the only places where the cards of their bosses drop. When eligible, a featured boss has a one-in-three targeted roll after a successful card drop. Your first card is quick: a common one within your first ten loots at the latest. Bad luck has a limit too: an epic or better comes within about ten cards, a legendary within about forty.
 
 ## Sands of Time
 
@@ -149,11 +156,16 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 ## Nouveautés de la 0.5.5
 
-L’album passe de 425 à **525 cartes** avec deux nouveaux chapitres. Les 100 nouvelles cartes utilisent les modèles 3D du jeu.
+L’album passe de 425 à **525 cartes**. Les deux nouveaux chapitres utilisent les modèles 3D du jeu pour les 100 nouvelles cartes, dont 38 communes, 30 rares, 22 épiques et 10 légendaires.
 
 - **Montures** réunit 40 montures, du Tigre zulien rapide au Char d’assaut qiraji noir.
-- **Tableau de chasse** rassemble 60 créatures, dont Humar le Fier et Rak’shiri. Quand tu trouves une carte en fouillant une créature rare de ce chapitre, tu as une chance de tomber sur son portrait.
-- Les deux chapitres comptent 38 communes, 30 rares, 22 épiques et 10 légendaires. Tu peux aussi fabriquer les cartes manquantes avec du Sable du temps.
+- **Tableau de chasse** rassemble 60 créatures. En fouillant une créature rare du chapitre, tu peux obtenir son portrait.
+- **Prépare ta chasse.** Ajoute les cartes manquantes à tes favoris, filtre par source et consulte les lieux des boss et les chances de butin ciblé dans le carnet. Une garantie de rareté peut temporairement bloquer un tirage ciblé.
+- **Gagne du Sable du temps** avec trois défis quotidiens et quatre hebdomadaires. Récupère tes récompenses dans le carnet avant minuit UTC. Les défis hebdomadaires se renouvellent le lundi. Les succès tiennent compte de tes anciennes cartes.
+- **Feuillette six doubles pages de statistiques.** Compare les taux observés aux chances de base, retrouve tes 20 dernières cartes et suis tes chapitres, tes boss, tes doublons, ton sable et tes séries de malchance. Les anciens albums conservent leurs totaux connus.
+- **Compare tes cartes en groupe.** Le partage est désactivé par défaut. Si tu l’actives, les membres du groupe peuvent demander la liste des cartes que tu possèdes. Choisis un membre qui a répondu pour voir les cartes qui te manquent.
+- **Butin corrigé.** La pêche passe de 1 % à 2 %. Les boss du monde ont leur propre source. Blanchetête et Mograine ont chacun leur tirage ciblé. Les boss vaincus à la suite sont comptés séparément. Les créatures ordinaires nommées suivent le taux ordinaire.
+- Les cartes légendaires bénéficient de nouveaux effets animés à la découverte.
 
 ## Nouveautés de la 0.5.4
 
@@ -163,7 +175,7 @@ L’album passe de 425 à **525 cartes** avec deux nouveaux chapitres. Les 100 n
 
 ## Nouveautés de la 0.5.3
 
-- **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Les boss du monde peuvent toujours tomber partout, et le Sable du temps permet toujours de tous les fabriquer
+- **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Depuis la 0.5.5, les boss du monde ont leur propre source ciblée, et le Sable du temps permet toujours de tous les fabriquer
 - **16 cartes ont une nouvelle illustration**, dont Karazhan, les Cavernes du temps, Zul'Gurub, Alexstrasza et Teldrassil
 - **Corrigé** : certaines cartes en 3D, comme le prophète Skeram, pouvaient s'ouvrir en très gros plan la première fois
 
@@ -214,7 +226,7 @@ La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : ell
 
 ![Où trouver les cartes](.github/images/panneau-3-ou-les-trouver-fr.jpg)
 
-**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre reconnu 25 %, ramassage ordinaire (objets de quête compris) 1 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés, et les cartes de leurs boss ne se trouvent que là. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
+**Chances d'avoir une carte** : boss de raid 100 %, pêche 2 %, boss du monde identifié 50 %, boss de donjon 50 %, créature rare 40 %, coffre reconnu 25 %, ramassage ordinaire (objets de quête compris) 1 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés, et les cartes de leurs boss ne se trouvent que là. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
 
 **Sable du temps** : un double se change en sable, et le sable fabrique la carte de ton choix. 100 grains pour une commune, 200 pour une rare, 600 pour une épique, 4 000 pour une légendaire.
 
