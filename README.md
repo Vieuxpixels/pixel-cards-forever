@@ -8,6 +8,20 @@ For World of Warcraft: Forever (client 1.60.1). Warcraft cards are hidden in you
 
 Type **/pixelcards** to open it.
 
+## New in 0.5.5
+
+The album grows from 425 to **525 cards** with two new chapters. All 100 new cards feature 3D models from the game.
+
+- **Mounts** brings together 40 mounts, from the Swift Zulian Tiger to the Black Qiraji Battle Tank.
+- **Hunting trophies** features 60 creatures, including Humar the Pridelord and Rak’shiri. When a rare creature gives you a card, you have a chance to find its own portrait.
+- The new cards include 38 common, 30 rare, 22 epic and 10 legendary cards. You can also craft missing cards with Sands of Time.
+
+## New in 0.5.4
+
+*   **One album per character, if you like**. In Options > AddOns > Pixel-Cards Forever, check the box to give each character their own empty album. Your shared album stays saved. Switch back at any time and keep your progress in both modes.
+*   **Fewer cards from ordinary pickups**. Picking up a quest object now gives you a 1% base chance of finding a card. Recognized treasure chests still give you 25%, and detected mining and herbalism gathers give you 6%.
+*   **The Stockade** has a new, sharper illustration.
+
 ## New in 0.5.3
 
 - **Boss cards now live where their boss lives**: dungeon boss cards only drop in dungeons, raid boss cards only in raids. While you're inside, one card in two is a boss card, as long as you miss some of that rarity. World bosses can still turn up anywhere, and Sands of Time can still craft any of them
@@ -49,13 +63,13 @@ Type **/pixelcards** to open it.
 
 With the new cards, a full album takes around 1,300 cards found by my simulations if you run dungeons and raids, 2,100 with dungeons only, 2,800 with neither. Your album, cards and sand are kept.
 
-The rest of this page is the original 0.4.5 presentation, kept as it was: it counted 325 cards, there are now 425.
+The rest of this page is the original 0.4.5 presentation, kept as it was: it counted 325 cards, there are now 525.
 
 ## What you collect
 
 - **325 cards**: 100 common, 120 rare, 72 epic and 33 legendary. Characters, places, bosses, creatures, weapons, classes and peoples, from the first war to the latest expansions
 - **A short piece of lore on every card**, and the character who found it, with the date
-- **One album for all your characters**, with tabs by rarity and one for the cards you miss
+- **One shared album or one per character**, with tabs by rarity and one for the cards you miss
 - Cards arrive face down. They glow in the color of their rarity, then you turn them over
 
 ![Four rarities](.github/images/panneau-2-decouverte-en.jpg)
@@ -75,7 +89,8 @@ Chance of a card:
 - Raid boss: 100%
 - Dungeon boss: 50%
 - Rare creature: 40%
-- Chest: 25%
+- Recognized treasure chest: 25%
+- Ordinary pickup (including quest objects): 1%
 - Herb or ore vein: 6%
 - Ordinary creature: 1%
 
@@ -132,6 +147,20 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 ![Pixel-Cards Forever](.github/images/panneau-1-banniere-forever-fr.jpg)
 
+## Nouveautés de la 0.5.5
+
+L’album passe de 425 à **525 cartes** avec deux nouveaux chapitres. Les 100 nouvelles cartes utilisent les modèles 3D du jeu.
+
+- **Montures** réunit 40 montures, du Tigre zulien rapide au Char d’assaut qiraji noir.
+- **Tableau de chasse** rassemble 60 créatures, dont Humar le Fier et Rak’shiri. Quand tu trouves une carte en fouillant une créature rare de ce chapitre, tu as une chance de tomber sur son portrait.
+- Les deux chapitres comptent 38 communes, 30 rares, 22 épiques et 10 légendaires. Tu peux aussi fabriquer les cartes manquantes avec du Sable du temps.
+
+## Nouveautés de la 0.5.4
+
+*   **Un album par personnage, si tu veux**. Dans Options > AddOns > Pixel-Cards Forever, coche la case « Un album pour chaque personnage ». Chacun commence avec un album vide. Tu peux revenir à l’album commun à tout moment et tu gardes ta progression dans les deux modes.
+*   **Moins de cartes en ramassant des objets**. Les ramassages ordinaires, dont les objets de quête, passent à 1 % de chance de base. Les coffres reconnus gardent leurs 25 % et les récoltes de minerai ou de plantes détectées gardent leurs 6 %.
+*   **La Prison** a une nouvelle illustration plus nette.
+
 ## Nouveautés de la 0.5.3
 
 - **Les cartes de boss se trouvent là où vit leur boss** : celles des boss de donjon seulement dans les donjons, celles des boss de raid seulement dans les raids. À l'intérieur, une carte sur deux est une carte de boss, tant qu'il t'en manque de cette rareté. Les boss du monde peuvent toujours tomber partout, et le Sable du temps permet toujours de tous les fabriquer
@@ -173,11 +202,11 @@ Des cartes de Warcraft se cachent dans tes coffres, tes récoltes et tes combats
 
 Avec les nouvelles cartes, un album complet demande environ 1 300 cartes trouvées d'après mes simulations si tu fais des donjons et des raids, 2 100 avec les donjons seulement, 2 800 sans les deux. Ton album, tes cartes et ton sable sont gardés.
 
-La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : elle comptait 325 cartes, il y en a maintenant 425.
+La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : elle comptait 325 cartes, il y en a maintenant 525.
 
 - **325 cartes** : 100 communes, 120 rares, 72 épiques et 33 légendaires. Personnages, lieux, boss, créatures, armes, classes et peuples
 - **Un court texte d'histoire sur chaque carte**, avec le personnage qui l'a trouvée et la date
-- **Un seul album pour tous tes personnages**, avec un onglet pour les cartes manquantes
+- **Un album commun ou un par personnage, au choix**, avec un onglet pour les cartes manquantes
 
 ![Une carte de chaque rareté se retourne](.github/images/decouverte-fr.gif)
 
@@ -185,7 +214,7 @@ La suite est la présentation d'origine de la 0.4.5, laissée telle quelle : ell
 
 ![Où trouver les cartes](.github/images/panneau-3-ou-les-trouver-fr.jpg)
 
-**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre 25 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés, et les cartes de leurs boss ne se trouvent que là. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
+**Chances d'avoir une carte** : boss de raid 100 %, boss de donjon 50 %, créature rare 40 %, coffre reconnu 25 %, ramassage ordinaire (objets de quête compris) 1 %, plante ou filon 6 %, créature ordinaire 1 %. Les donjons et les raids donnent de meilleures raretés, et les cartes de leurs boss ne se trouvent que là. Ta première carte, une commune, arrive en dix fouilles au plus. Ensuite, une épique ou mieux arrive en une dizaine de cartes au plus, une légendaire en une quarantaine.
 
 **Sable du temps** : un double se change en sable, et le sable fabrique la carte de ton choix. 100 grains pour une commune, 200 pour une rare, 600 pour une épique, 4 000 pour une légendaire.
 
